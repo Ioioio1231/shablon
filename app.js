@@ -1710,6 +1710,594 @@
 // }
 
 
+// //БЛОК 11 задача 1-2
+// let coordsBtn = document.querySelector('#get-coords-btn')
+
+// let coordsInfo = document.querySelector('#coords-info')
+
+// let measureBox = document.querySelector('#measure-box')
+
+
+// coordsBtn.addEventListener('click',()=>{
+//     let rect = measureBox.getBoundingClientRect();
+//     coordsInfo.innerHTML =  `
+//         clientWidth / clientHeight: ${measureBox.clientWidth} / ${measureBox.clientHeight}<br> 
+//         offsetWidth / offsetHeight: ${measureBox.offsetWidth} / ${measureBox.offsetHeight}<br> 
+//         scrollWidth / scrollHeight: ${measureBox.scrollWidth} / ${measureBox.scrollHeight}<br> 
+//         rect.top / rect.bottom: ${rect.top} / ${rect.bottom}<br>
+//         rect.left / rect.right: ${rect.left} / ${rect.right}    
+//      `  
+// })
+
+
+// //БЛОК 11 задача 3
+// let gallery = document.querySelector('.gallery')
+
+// gallery.addEventListener('click',(el)=>{
+//     if(el.target.tagName === 'IMG'){
+//         el.target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+//     }
+//     console.log(el.target)
+// })
+
+
+// //Блок 11 задача 4 
+// let buttonUp = document.createElement('button')
+// buttonUp.textContent = 'Наверх'
+// buttonUp.style.position = 'fixed'
+// buttonUp.style.top = '10px'
+// buttonUp.style.right = '10px'
+// buttonUp.style.display = 'none'
+// document.body.append(buttonUp)
+
+// window.addEventListener('scroll',()=>{
+//  if(window.scrollY > 200) {
+//     buttonUp.style.display = 'block'
+//  } else {
+//     buttonUp.style.display = 'none'
+//  }
+
+
+//  console.log(window.scrollY)
+// })
+
+//  buttonUp.addEventListener('click',()=>{
+//     window.scrollTo({ top: 0, behavior: 'smooth' }); // плавно
+//  })
+
+// //Блок 11 задача 5 подсмотрел
+// function isFullyVis(el) {
+//     let rect = el.getBoundingClientRect();
+//     return rect.top >= 0 && rect.left >= 0 && rect.bottom <= window.innerHeight && rect.right <= window.innerHeight
+// }
+
+
+
+// //задача 1 - задача 2
+// let btnMeasure = document.querySelector('#btn-measure')
+// let measureOut = document.querySelector('#measure-output')
+// let testBox =document.querySelector('#test-box')
+
+
+// btnMeasure.addEventListener('click',()=>{
+//     let rect = testBox.getBoundingClientRect()
+//     measureOut.innerHTML = `
+//         offsetWidth и offsetHeight блока #test-box - ${testBox.offsetWidth} / ${testBox.offsetHeight}<br>
+//         clientWidth и clientHeight блока #test-box - ${testBox.clientWidth} / ${testBox.clientHeight}<br>
+//         testBox.scrollHeight - ${testBox.scrollHeight}<br>
+//         textBox rect top left bottom right - ${rect.top} - ${rect.left} - ${rect.bottom} - ${rect.right}        `
+
+
+    
+// })
+
+// //задача 3
+
+
+
+// //задача 4 сам сделаю кнопку, мой вариант лучше как будто
+
+// let btn = document.createElement('button')
+// btn.textContent = 'Наверх'
+// btn.style.display = 'none'
+// btn.style.position = 'fixed'
+// btn.style.top = '20px'
+// btn.style.right = '20px'
+// btn.style.borderRadius = '30px'
+// btn.style.backgroundColor = 'black'
+// btn.style.color = 'white'
+// btn.style.border = '1px dashed black'
+
+// document.body.append(btn)
+
+
+// window.addEventListener('scroll',()=>{
+//     if(window.scrollY > 150) {
+//         btn.style.display = 'block'
+//     } else {
+//         btn.style.display = 'none'
+//     }
+// })
+
+
+// btn.addEventListener('click',()=>{
+//     window.scrollTo({top: 0,behavior:'smooth'})
+// })
+
+
+// //задача 5
+// let btnCheck = document.querySelector('#btn-check')
+// let targetElement = document.querySelector('#target-element')
+// let checkOut = document.querySelector('#check-output')
+
+
+// btnCheck.addEventListener('click',()=>{
+//     let rect = targetElement.getBoundingClientRect();
+//     if(rect.top >= 0 && rect.left >= 0 && rect.bottom <= window.innerHeight && rect.right <= window.innerWidth) {
+//         console.log('da')
+//     } else {
+//         console.log('net') // это тип ответ, не хочется лишние строки inner делать, я дальше уже знаю
+//     }
+// })
+
+// //1
+// let list = document.querySelector('#list')
+// let btn = document.querySelector('#btn')
+// let num = 1;
+
+// btn.addEventListener('click',()=>{
+//     let li = document.createElement('li')
+//     li.textContent = `Новый пункт ${num}`
+//     list.append(li)
+//     num += 1;
+// })
+
+// //2
+// list.addEventListener('click',(el)=>{
+    
+//     if(el.target.tagName === 'LI') {
+//         el.target.classList.add('mama') //  в css задал стиль
+//         console.log(el.target)
+//     }
+// })
+
+
+// //3
+// let clearBtn = document.querySelector('#clear')
+
+// clearBtn.addEventListener('click',()=>{
+//     list.innerHTML=''
+// })
+
+
+// let list = document.querySelector('#list')
+// let addBtn = document.querySelector('#add-btn')
+
+// addBtn.addEventListener('click',()=>{
+//     let li = document.createElement('li')
+//     li.textContent = 'пункт'
+//     list.append(li)
+// })
+
+
+// //2 
+// let colorBtn = document.querySelector('#color-btn')
+// let box = document.querySelector('#box')
+
+// colorBtn.addEventListener('click',()=>{
+//     box.style.backgroundColor = `rgb(${Math.floor(Math.random()*256)},${Math.floor(Math.random()*256)},${Math.floor(Math.random()*256)})`
+    
+// })
+
+
+// //3
+// let greetBtn = document.querySelector('#greet-btn')
+// let nameInput = document.querySelector('#name-input')
+// let greeting = document.querySelector('#greeting')
+
+// greetBtn.addEventListener('click',()=>{
+//     greeting.textContent = `Привет, ${nameInput.value}`
+//     nameInput.value = ''
+// })
+
+// //4
+// let parentBox = document.querySelector('#parent-box')
+// let result = document.querySelector('#result')
+// parentBox.addEventListener('click',(el)=>{
+//     if(el.target.classList.contains('child-btn')) {
+//         result.textContent = `Клик по ${el.target.tagName}`
+//     } else {
+//         result.textContent = ''
+//     }
+// })
+
+
+// //5
+// let hideBtn = document.querySelector('#hide-btn')
+// let targetBox = document.querySelector('#target-box')
+// let showBtn = document.querySelector('#show-btn')
+
+// hideBtn.addEventListener('click',()=>{
+//     targetBox.style.display = 'none';
+// })
+
+// showBtn.addEventListener('click',()=>{
+//     targetBox.style.display = 'block'
+// })
+
+
+// let changeBtn = document.querySelector('#change-text')
+// let textBox = document.querySelector('#text-box')
+
+// changeBtn.addEventListener('click',()=>{
+//     textBox.textContent = 'Новый текст'
+// })
+
+// //2 
+// let toggleClass = document.querySelector('#toggle-class')
+// let classBox = document.querySelector('#class-box')
+
+// toggleClass.addEventListener('click',()=>{
+//     classBox.classList.toggle('active')
+// })
+
+
+// //3
+// let findSiblings = document.querySelector('#find-siblings')
+// let siblingsText = document.querySelector('#siblings-result')
+
+// findSiblings.addEventListener('click',()=>{
+//     let childSecond = document.querySelector('#child-2')
+//     siblingsText.textContent = `сл:${childSecond.nextElementSibling.textContent}, пр: ${childSecond.previousElementSibling.textContent}`
+// })
+
+// //4
+// let addTaskBtn = document.querySelector('#add-task-btn')
+// let todoList = document.querySelector('#todo-list')
+// let deleteBtn = document.querySelector('#delete-btn')
+
+// addTaskBtn.addEventListener('click',()=>{
+//     let li = document.createElement('li')
+//     li.textContent = 'Новая задача'
+//     let btnDeleteLi = document.createElement('button')
+//     btnDeleteLi.textContent = 'X'
+
+//     li.append(btnDeleteLi)
+
+//     todoList.append(li)
+// })
+
+
+// todoList.addEventListener('click',(el)=>{
+//     if(el.target.tagName ==='BUTTON') {
+//         el.target.remove(); //не помню как конретно li дулаить тот где кнопка, когда не указаны классы и т д
+//     }
+// })
+
+
+
+
+// //5 
+// let liveInput = document.querySelector('#live-input')
+// let liveOutput = document.querySelector('#live-output')
+
+
+// liveInput.addEventListener('input',()=>{   
+//     liveOutput.textContent = `${liveInput.value}`
+// })
+
+
+// //1
+// let saveStorage = document.querySelector('#save-storage')
+// let storageKey = document.querySelector('#storage-key')
+// let storageValue = document.querySelector('#storage-value')
+
+// saveStorage.addEventListener('click',()=>{
+//     localStorage.setItem(storageKey.value,storageValue.value)
+//     alert('Сохранено')
+// })
+
+// //2
+// let loadStorageBtn = document.querySelector('#load-storage')
+// let storageDisplay = document.querySelector('#storage-display')
+
+// loadStorageBtn.addEventListener('click',()=>{
+//     let valueKey = localStorage.getItem(storageKey.value)
+//     storageDisplay.textContent = valueKey === null ? 'Не найдено' : valueKey
+// })
+
+// //3 
+// let clearStorageBtn = document.querySelector("#clear-storage")
+// clearStorageBtn.addEventListener('click',()=>{
+//     localStorage.clear();
+// })
+
+
+
+// //1
+// let saveNameBtn = document.querySelector('#save-name')
+// let nameInput = document.querySelector('#name-input')
+
+// saveNameBtn.addEventListener('click',()=>{
+//     localStorage.setItem('username',nameInput.value)
+// })
+
+
+// //2
+// let loadNameBtn = document.querySelector('#load-name')
+// let nameResult = document.querySelector('#name-result')
+
+// loadNameBtn.addEventListener('click',()=>{
+//     let valueUserName = localStorage.getItem('username')
+//     nameResult.textContent = valueUserName === null ? 'Имя не сохранено' : valueUserName
+// })
+// //3
+// let saveThemeBtn = document.querySelector('#save-theme')
+
+// saveThemeBtn.addEventListener('click',()=>{
+//     localStorage.setItem('theme','dark')
+// })
+
+
+// //4
+// let resetThemeBtn = document.querySelector('#reset-theme')
+
+// resetThemeBtn.addEventListener('click',()=>{
+//     localStorage.removeItem('theme')
+// })
+
+
+// //5
+// let addNoteBtn = document.querySelector('#add-note')
+// let noteInput = document.querySelector('#note-input')
+// let notesList = document.querySelector('#notes-list')
+// let massive = JSON.parse(localStorage.getItem('notes')) || [];
+
+// addNoteBtn.addEventListener('click',()=>{
+//     massive.push(noteInput.value)
+    
+//     localStorage.setItem('notes',JSON.stringify(massive))
+
+
+//     let li = document.createElement('li')
+//     li.textContent = noteInput.value
+//     notesList.append(li)    
+
+    
+//     noteInput.value = ''
+
+    
+    
+// })
+
+
+
+// let clearLocalBtn = document.createElement('button')
+// clearLocalBtn.textContent = 'Очистить локалку'
+// clearLocalBtn.style.marginTop = '10px'
+
+// notesList.append(clearLocalBtn)
+
+
+
+// clearLocalBtn.addEventListener('click',()=>{
+//     localStorage.clear();
+// })
+
+
+
+
+// to do list 
+
+// let taskInput = document.querySelector('#task-input')
+// let addTaskBtn = document.querySelector('#add-task-btn')
+// let taskList = document.querySelector('#task-list')
+
+// addTaskBtn.addEventListener('click',()=>{
+//     let textTask = taskInput.value.trim()
+
+//     if(textTask) {
+//         todos.push(textTask)
+//         save();
+//         render();
+//         taskInput.value = '';
+//     }
+// })
+
+
+
+// taskList.addEventListener('click',(el)=>{
+//     if(el.target.classList.contains('delete-btn'))
+//     {
+//         let li = el.target.closest('li')
+
+//         let index = Array.from(taskList.children).indexOf(li)
+
+//         todos.splice(index,1)
+
+//         save();
+//         render();
+//     }
+// })
+
+
+
+// let todos = JSON.parse(localStorage.getItem('todos')) || [];
+
+// function save() {
+//     localStorage.setItem('todos',JSON.stringify(todos))
+// }
+
+
+// function render(){
+//     taskList.innerHTML = '';
+//     todos.forEach(element => {
+//         let li = document.createElement('li')
+//         li.textContent= element;
+
+//         let buttonDelete = document.createElement('button')
+//         buttonDelete.textContent = 'Удалить'
+//         buttonDelete.classList.add('delete-btn')
+
+//         li.append(buttonDelete)
+
+//         taskList.append(li)
+//     });
+// }
+
+
+
+
+
+// render();
+
+
+
+
+
+
+
+// let taskInput = document.querySelector('#task-input')
+// let addTaskBtn = document.querySelector('#add-task-btn')
+// let taskList = document.querySelector('#task-list')
+
+
+// let todos = JSON.parse(localStorage.getItem('todos')) || []
+
+
+
+
+// function save() {
+//     localStorage.setItem('todos',JSON.stringify(todos))
+// }
+
+
+// function render(){
+//     taskList.innerHTML = ''
+//     todos.forEach(element => {
+//         let li = document.createElement('li')
+//         li.textContent = element
+
+//         let delBtn = document.createElement('button')
+//         delBtn.classList.add('delete-btn')
+//         delBtn.textContent = 'Удалить'
+//         li.append(delBtn)
+
+//         taskList.append(li)
+//     });
+// }
+
+
+
+
+// addTaskBtn.addEventListener('click',()=>{
+//     let textInput = taskInput.value.trim();
+
+//     if(textInput) {
+//         todos.push(textInput)
+//         save();
+//         render();
+//         taskInput.value = ''
+//     }
+// })
+
+
+// taskList.addEventListener('click',(el)=>{
+//     if(el.target.classList.contains('delete-btn')) {
+//         let li = el.target.closest('li')
+
+//         let index = Array.from(taskList.children).indexOf(li)
+
+//         todos.splice(index,1)
+
+
+//         save();
+//         render();
+//     }    
+// })
+
+
+
+// render();
+
+
+
+// let taskInput = document.querySelector('#task-input')
+// let addTaskBtn = document.querySelector('#add-task-btn')
+// let taskList = document.querySelector('#task-list')
+
+// let todos  = JSON.parse(localStorage.getItem('todos')) || []
+
+// function save(){
+//     localStorage.setItem('todos',JSON.stringify(todos))
+// }
+
+// function render(){
+//     taskList.innerHTML = ''
+
+//     todos.forEach(element => {
+//         let li = document.createElement('li')
+//         li.textContent = element
+
+//         let deleteBtn = document.createElement('button')
+//         deleteBtn.textContent = 'Удалить'
+//         deleteBtn.classList.add('delete-btn')
+
+//         li.append(deleteBtn)
+
+//         taskList.append(li)
+        
+       
+
+//     });
+// }
+
+// addTaskBtn.addEventListener('click',()=>{
+//     let textInput = taskInput.value
+
+//     if(textInput) {
+//         todos.push(textInput)
+//         save();
+//         render();
+//         taskInput.value='';
+//     }
+// })
+
+// taskList.addEventListener('click',(el)=>{
+//     if(el.target.classList.contains('delete-btn')) {
+//         let li = el.target.closest('li')
+
+//         let index = Array.from(taskList.children).indexOf(li)
+
+//         todos.splice(index,1)
+
+//         save();
+//         render();
+//     }
+// })
+
+// render();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1845,3 +2433,73 @@ faqContainer.addEventListener('click', (event) => {
         questionBtn.classList.toggle('active');
     }
 });
+
+
+//to-do
+let addTaskBtn = document.querySelector('#add-task-btn')
+let taskInput = document.querySelector('#task-input')
+let taskList = document.querySelector('#task-list')
+
+let todos = JSON.parse(localStorage.getItem('todos')) || []
+
+function save(){
+    localStorage.setItem('todos',JSON.stringify(todos))
+}
+
+
+function render(){
+    taskList.innerHTML = ''
+
+    todos.forEach(element => {
+        let li = document.createElement('li')
+        li.textContent = element;
+
+        let delBtn = document.createElement('button')
+        delBtn.classList.add('delete-btn')
+        delBtn.textContent = 'Удалить задачу'
+
+        li.append(delBtn)
+
+        taskList.append(li)
+    });
+}
+
+
+
+addTaskBtn.addEventListener('click',()=>{
+    let textInputTask = taskInput.value
+
+    if(textInputTask) {
+        todos.push(textInputTask);
+        save();
+        render();
+        taskInput.value = ''
+    }
+})
+
+
+taskList.addEventListener('click',(el)=>{
+    if(el.target.classList.contains('delete-btn')) {
+        let li = el.target.closest('li')
+
+        let index = Array.from(taskList.children).indexOf(li)
+
+        todos.splice(index,1)
+
+        save();
+        render();
+    }
+})
+
+
+
+
+let btnClearTask = document.querySelector('#btn-clear-local')
+
+btnClearTask.addEventListener('click',()=>{
+    todos = [];              // очищаем массив в памяти
+    localStorage.removeItem('todos'); // удаляем только ключ todos
+    render();   
+})
+
+render();
