@@ -935,7 +935,6 @@ h2 {
 
     #logo {
         margin: 0 auto 20px !important;
-
     }
 
     h1 {
@@ -945,17 +944,19 @@ h2 {
         font-size: 2rem;
     }
 
+    /* 1. Навменю — уже и с переносом */
     .nav-menu {
         margin: 0 auto !important;
         padding: 0 !important;
         justify-content: center !important;
-        
+        gap: 15px !important;
+        flex-wrap: wrap !important;
     }
 
     .nav-menu a {
-        font-size: 1.4rem;
+        font-size: 1.2rem;
         text-decoration: none;
-        padding-bottom: 15px;
+        padding-bottom: 10px;
     }
 
     #btn-change-fone {
@@ -967,12 +968,11 @@ h2 {
     main {
         width: 90%;
     }
-    
+
     #img-picture {
         border-radius: 30px;
         height: 35vh;
     }
-    
 
     .picture-text-flex {
         margin: 0 auto;
@@ -980,41 +980,32 @@ h2 {
         padding-top: 10px;
     }
 
-
-
-
     .div-form {
         width: 90% !important;
-        padding: 60px !important; /* ← добавь отступы внутри формы */
+        padding: 60px !important;
     }
 
-    /* Поля на всю ширину */
     .div-form-name,
     .div-form-email {
-        width: 90% !important; /* ← было 65-70%, теперь 100% */
+        width: 90% !important;
         margin: 0 auto;
     }
 
     .div-form-text {
-        width: 100% !important; /* ← было 65-70%, теперь 100% */
+        width: 100% !important;
         margin: 0 auto;
     }
 
-
-    /* Кнопка на всю ширину */
     .div-form-button {
-        width: 80% !important; /* ← было 30%, теперь 100% */
+        width: 80% !important;
         margin: 0 auto;
     }
 
-    /* Убедимся, что input/textarea растягиваются */
     input, textarea {
         width: 100% !important;
-        box-sizing: border-box; /* ← чтобы padding не увеличивал ширину */
-
+        box-sizing: border-box !important;
         font-size: 1rem;
     }
-
 
     input::placeholder {
         font-size: 0.9rem;
@@ -1028,6 +1019,7 @@ h2 {
     .card-grid {
         width: 100%;
     }
+
     .card {
         width: 90%;
     }
@@ -1036,23 +1028,20 @@ h2 {
         margin: 0 auto;
         width: 90%;
         grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-        gap:60px;
+        gap: 60px;
     }
 
-        .products-card-grid p {
-            font-size: 1.4rem;
-        }
+    .products-card-grid p {
+        font-size: 1.4rem;
+    }
 
-        .products-card-grid img {
-            width: 100%;
-        }
+    .products-card-grid img {
+        width: 100%;
+    }
 
-        .products-card-grid button {
-            font-size: 1.05rem;
-        }
-
-
-
+    .products-card-grid button {
+        font-size: 1.05rem;
+    }
 
     .modal {
         width: 100%;
@@ -1080,22 +1069,22 @@ h2 {
         font-size: 0.9rem;
     }
 
-
     .faq {
         width: 90%;
         padding: 50px 0px 50px 0px;
         margin: 0 auto;
         text-align: center;
         margin-bottom: 100px;
-       
     }
+
     .faq-container {
         width: 100% !important;
     }
-    .faq-1,.faq-2,.faq-3 {
+
+    .faq-1, .faq-2, .faq-3 {
         width: 100%;
     }
-    
+
     h2 {
         font-size: 2.3rem;
     }
@@ -1104,13 +1093,11 @@ h2 {
         font-size: 1.1rem;
     }
 
-
-
+    /* 2. To-Do: кнопка "Добавить" — не выпирает текст */
     .to-do-list {
         width: 95%;
         margin: 0 auto;
-    }   
-
+    }
 
     .to-do-list-block {
         width: 100%;
@@ -1120,9 +1107,11 @@ h2 {
         width: 90%;
     }
 
-
     #task-input {
         border-radius: 30px;
+        min-height: 45px !important;
+        height: auto !important;
+        font-size: 1rem !important;
     }
 
     #task-input::placeholder {
@@ -1133,51 +1122,39 @@ h2 {
     }
 
     #add-task-btn {
-        
-        height: 5vh;
-        width: 50%;
-        
-        font-size: 0.9rem;
+        height: auto !important;
+        min-height: 50px !important;
+        width: 40% !important;
+        padding: 10px 15px !important;
+        font-size: 0.9rem !important;
+        flex-shrink: 0;
     }
 
-
-
+    /* 3. Задачи — в одну строку, кнопка не сжимается */
     .to-do-task-list-block {
         width: 90%;
-        min-height: 350px;        
+        min-height: 350px;
     }
 
     #task-list {
-        width: 100%; 
+        width: 100%;
         font-size: 1.4rem;
     }
 
-    #task-list li { 
+    #task-list li {
         width: 100%;
+        flex-wrap: nowrap !important;
+        gap: 10px;
     }
-
-
 
     .delete-btn {
-        font-size: 0.9rem;
-        height: 4.5vh;
-        width: 50%;
+        flex-shrink: 0 !important;
+        height: auto !important;
+        padding: 5px 10px !important;
+        font-size: 0.85rem !important;
+        width: auto !important;
+        margin-left: 10px;
     }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 }
 
 
