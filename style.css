@@ -2,12 +2,10 @@
     box-sizing: border-box;
     margin: 0;
     scroll-behavior: smooth;
-    
 }
 
 body:has(.modal.active) {
     overflow: hidden;
-    
 }
 
 header {
@@ -27,64 +25,59 @@ header {
 
 h1 {
     padding-left: 150px;
-     font-size: 2.5rem;
-     font-family: Arial, Helvetica, sans-serif;
-     letter-spacing: 2px;
-     text-align: center;
+    font-size: 2.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    text-align: center;
 }
 
 .nav-menu {
     display: flex;
-    gap:20px;
+    gap: 20px;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1.5rem;
     letter-spacing: 2px;
-    text-align: center;    
+    text-align: center;
 }
 
 a {
-    color: rgb(50, 50, 50)
-    
+    color: rgb(50, 50, 50);
 }
 a:hover {
-    color:red;
+    color: red;
     font-size: 1.6rem;
 }
 
-
 #btn-change-fone {
     background-color: black;
-    color:white;
+    color: white;
     width: 120px;
     height: 40px;
     border: none;
     border-radius: 10px;
     font-size: 1.5rem;
-    font-family:Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     letter-spacing: 1px;
     font-weight: 600;
 }
 
 #btn-change-fone:hover {
     background-color: rgb(247, 247, 247);
-    color:black;
+    color: black;
     width: 130px;
     height: 50px;
     font-size: 1.7rem;
 }
 
-
 main {
     width: 70%;
     margin: 0 auto;
-
 }
 
 .picture-big {
-   text-align: center;
-   padding-top: 100px;
-   padding-bottom: 100px;
-   
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
 }
 
 #img-picture {
@@ -92,14 +85,11 @@ main {
     border-radius: 100px;
 }
 
-
-
 #text-picture {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1.5rem;
     font-weight: 500;
 }
-
 
 #btn-p-hidden {
     border: 1px solid pink;
@@ -110,8 +100,7 @@ main {
     width: 100px;
 }
 
-
-#btn-p-hidden:hover{
+#btn-p-hidden:hover {
     border: 1px solid black;
     padding: 3px;
     background-color: rgb(250, 58, 138);
@@ -124,10 +113,7 @@ main {
     justify-content: center;
     gap: 20px;
     padding-top: 10px;
-    
 }
-
-
 
 .div-form {
     width: 50%;
@@ -139,24 +125,21 @@ main {
     padding: 100px;
     margin-bottom: 200px;
     border-radius: 50px;
-   transition: box-shadow 0.3s ease;
-     box-shadow: 0px 0px 60px rgba(255, 116, 192, 0.8);
+    transition: box-shadow 0.3s ease;
+    box-shadow: 0px 0px 60px rgba(255, 116, 192, 0.8);
     border: 1.5px solid rgb(255, 97, 163);
 }
 
 .div-form:hover {
-    
     box-shadow: 0px 0px 120px rgba(255, 63, 169, 0.8);
 }
-
 
 .form {
     width: 100%;
     display: grid;
     justify-items: center;
-    gap:17px;
+    gap: 17px;
 }
-
 
 .div-form-name {
     margin: 0 auto;
@@ -168,9 +151,9 @@ main {
     width: 65%;
 }
 
-.div-form-text{
-   margin: 0 auto;
-   width: 70%;
+.div-form-text {
+    margin: 0 auto;
+    width: 70%;
 }
 
 .div-form-button {
@@ -182,24 +165,23 @@ main {
     width: 100%;
     height: 35px;
     font-size: 1rem;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     text-align: center;
     border-radius: 30px;
-    border:1px solid rgb(113, 113, 113);
+    border: 1px solid rgb(113, 113, 113);
     color: black;
     letter-spacing: 2px;
 }
 
-input::placeholder{
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+input::placeholder {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 0.9rem;
-    color:black;
+    color: black;
     letter-spacing: 1px;
     opacity: 1;
 }
 
-
-input:hover{
+input:hover {
     background-color: rgb(253, 252, 251);
     border: none;
     border: 3px solid white;
@@ -210,15 +192,14 @@ textarea {
     height: 75px;
     font-size: 1rem;
     border: 1px solid rgb(113, 113, 113);
-    color:black;
+    color: black;
     border-radius: 15px;
-
 }
 
 textarea::placeholder {
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 0.8rem;
-    color:black;
+    color: black;
     opacity: 1;
 }
 
@@ -226,7 +207,6 @@ textarea:hover {
     background-color: rgb(253, 252, 251);
     border: none;
     border: 3px solid white;
-    
 }
 
 #form-btn {
@@ -236,17 +216,14 @@ textarea:hover {
     border: 2px solid pink;
     border-radius: 30px;
     background-color: white;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    font-size:0.9rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 #form-btn:hover {
     background-color: rgb(255, 230, 183);
-    border: 3px solid white ;
+    border: 3px solid white;
     height: 47px;
 }
-
-
 
 .card-grid {
     width: 85%;
@@ -254,7 +231,6 @@ textarea:hover {
     text-align: center;
     padding-top: 100px;
     padding-bottom: 100px;
-    
 }
 
 .card-grid h2 {
@@ -263,8 +239,6 @@ textarea:hover {
     font-size: 2.7rem;
     letter-spacing: 5px;
 }
-
-
 
 .card {
     border-radius: 12px;
@@ -279,12 +253,12 @@ textarea:hover {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     justify-items: center;
-    gap:100px;
+    gap: 100px;
     padding-bottom: 100px;
 }
 
 .products-card-grid p {
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 1.2rem;
     padding-top: 10px;
     padding-bottom: 20px;
@@ -297,21 +271,19 @@ textarea:hover {
 }
 
 .products-card-grid button {
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 0.9rem;
-    color:rgb(252, 250, 239);
+    color: rgb(252, 250, 239);
     background-color: rgb(255, 113, 172);
     border: 1px dashed white;
     border-radius: 10px;
     padding: 7px;
-
 }
 
 .products-card-grid button:hover {
     background-color: rgb(255, 75, 75);
     box-shadow: 0px 0px 100px rgba(0, 0, 0, 1);
 }
-
 
 .add-card {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -328,15 +300,11 @@ textarea:hover {
     box-shadow: 0px 0px 100px rgba(0, 0, 0, 1);
 }
 
-
-
-
 .modal-window {
     width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
-    justify-items: center;
     padding-top: 300px;
     padding-bottom: 300px;
 }
@@ -351,8 +319,7 @@ textarea:hover {
     width: 100%;
     height: 100%;
     background-color: rgba(0, 0, 0, 0.5);
-    z-index: 1000; 
-
+    z-index: 1000;
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
@@ -374,7 +341,6 @@ textarea:hover {
     height: 50vh;
     background-color: rgb(224, 224, 224);
     border-radius: 20px;
-
     transform: scale(0.9);
     transition: transform 1s ease;
 }
@@ -384,7 +350,7 @@ textarea:hover {
 }
 
 .modal.active p {
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 1.2rem;
     padding-top: 10px;
     padding-bottom: 20px;
@@ -397,16 +363,15 @@ textarea:hover {
     border-radius: 20px;
     background-color: rgb(255, 113, 172);
     border: 2px dashed white;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 0.9rem;
-    color:rgb(252, 250, 239);
+    color: rgb(252, 250, 239);
 }
 
 .btn-modal:hover {
-    box-shadow: 0px 0px 100px rgba(0,0,0,0.5);
+    box-shadow: 0px 0px 100px rgba(0, 0, 0, 0.5);
     background-color: rgb(255, 73, 149);
 }
-
 
 .btn-modal-exit {
     width: 10vw;
@@ -414,21 +379,15 @@ textarea:hover {
     border-radius: 20px;
     background-color: rgb(255, 113, 172);
     border: 2px dashed white;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 0.9rem;
-    color:rgb(252, 250, 239);
-
+    color: rgb(252, 250, 239);
 }
-
 
 .btn-modal-exit:hover {
-    
-    box-shadow: 0px 0px 100px rgba(0,0,0,0.5);
+    box-shadow: 0px 0px 100px rgba(0, 0, 0, 0.5);
     background-color: rgb(255, 73, 149);
 }
-
-
-
 
 .faq {
     padding-top: 100px;
@@ -439,10 +398,9 @@ textarea:hover {
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    border: 2px dashed ;
+    border: 2px dashed;
     margin-bottom: 200px;
 }
-
 
 h2 {
     font-size: 3rem;
@@ -451,52 +409,45 @@ h2 {
     text-align: center;
 }
 
-
 .faq-container {
     width: 100%;
     display: flex;
     justify-content: center;
     text-align: center;
     flex-direction: column;
-    gap:20px
+    gap: 20px;
 }
 
-.faq-1 {
+.faq-1, .faq-2, .faq-3 {
     margin: 0 auto;
     width: 80%;
     display: flex;
     justify-content: center;
     flex-direction: column;
-    
 }
 
-.faq-question-1 {
-    position: relative; /* Обязательно! Чтобы стрелка позиционировалась внутри кнопки */
+.faq-question-1, .faq-question-2, .faq-question-3 {
+    position: relative;
     margin: 0 auto;
     width: 70%;
     border: 2px dashed white;
     background-color: rgb(255, 113, 172);
-    min-height: 7vh; /* Лучше min-height, чтобы длинный текст не вылезал за края */
+    min-height: 7vh;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 1.2rem;
     color: rgb(252, 250, 239);
     cursor: pointer;
-
-    /* Отступ справа с запасом, чтобы текст никогда не наезжал на стрелку */
-    padding: 10px 50px 10px 25px; 
-    text-align: left; /* Выравнивание текста по левому краю (можно поставить center) */
+    padding: 10px 50px 10px 25px;
+    text-align: left;
     transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.faq-question-1:hover {
-   box-shadow: 0px 0px 60px rgba(0,0,0,0.5);
+.faq-question-1:hover, .faq-question-2:hover, .faq-question-3:hover {
+    box-shadow: 0px 0px 60px rgba(0, 0, 0, 0.5);
     background-color: rgb(255, 73, 149);
 }
 
-
-
-.faq-answer-1 {
-    
+.faq-answer-1, .faq-answer-2, .faq-answer-3 {
     margin: 0 auto;
     width: 50%;
     display: flex;
@@ -507,247 +458,45 @@ h2 {
     background-color: rgb(254, 249, 249);
     border-radius: 40px;
     text-decoration: underline;
-
-    
     max-height: 0;
     opacity: 0;
-    padding: 0 20px; 
+    padding: 0 20px;
     margin-top: 0;
     margin-bottom: 0;
-    overflow: hidden; 
-
-    
+    overflow: hidden;
     transition: max-height 0.6s ease, opacity 0.6s ease, padding 1s ease, margin 0.4s ease;
 }
 
-
-.faq-answer-1.open{
-    max-height: 500px; 
+.faq-answer-1.open, .faq-answer-2.open, .faq-answer-3.open {
+    max-height: 500px;
     opacity: 1;
     padding: 20px;
     margin-top: 20px;
     margin-bottom: 20px;
 }
 
-/* ии попросил сделать стрелку*/
-.faq-question-1::after {
+.faq-question-1::after, .faq-question-2::after, .faq-question-3::after {
     content: "";
-    position: absolute; /* Жестко фиксируем стрелку */
-    right: 25px;        /* Отступ строго от правого края кнопки */
-    top: 50%;           /* Ставим ровно по центру по вертикали */
-    
+    position: absolute;
+    right: 25px;
+    top: 50%;
     width: 10px;
     height: 10px;
     border-right: 3px solid rgb(252, 250, 239);
     border-bottom: 3px solid rgb(252, 250, 239);
-    
-    /* Центрируем и поворачиваем в стрелку вниз */
-    transform: translateY(-70%) rotate(45deg); 
+    transform: translateY(-70%) rotate(45deg);
     transition: transform 0.4s ease;
 }
 
-.faq-question-1.active::after {
-    /* При открытии переворачиваем вверх и чуть корректируем центр */
+.faq-question-1.active::after, .faq-question-2.active::after, .faq-question-3.active::after {
     transform: translateY(-30%) rotate(-135deg);
 }
-
-
-
-.faq-2 {
-    margin: 0 auto;
-    width: 80%;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    
-}
-
-.faq-question-2 {
-    position: relative; /* Обязательно! Чтобы стрелка позиционировалась внутри кнопки */
-    margin: 0 auto;
-    width: 70%;
-    border: 2px dashed white;
-    background-color: rgb(255, 113, 172);
-    min-height: 7vh; /* Лучше min-height, чтобы длинный текст не вылезал за края */
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 1.2rem;
-    color: rgb(252, 250, 239);
-    cursor: pointer;
-
-    /* Отступ справа с запасом, чтобы текст никогда не наезжал на стрелку */
-    padding: 10px 50px 10px 25px; 
-    text-align: left; /* Выравнивание текста по левому краю (можно поставить center) */
-    transition: background-color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.faq-question-2:hover {
-   box-shadow: 0px 0px 60px rgba(0,0,0,0.5);
-    background-color: rgb(255, 73, 149);
-}
-
-
-
-.faq-answer-2 {
-    
-    margin: 0 auto;
-    width: 50%;
-    display: flex;
-    justify-content: center;
-    font-size: 1.1rem;
-    letter-spacing: 2px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    background-color: rgb(254, 249, 249);
-    border-radius: 40px;
-    text-decoration: underline;
-
-    
-    max-height: 0;
-    opacity: 0;
-    padding: 0 20px; 
-    margin-top: 0;
-    margin-bottom: 0;
-    overflow: hidden; 
-
-    
-    transition: max-height 0.6s ease, opacity 0.6s ease, padding 1s ease, margin 0.4s ease;
-}
-
-
-.faq-answer-2.open{
-    max-height: 500px; 
-    opacity: 1;
-    padding: 20px;
-    margin-top: 20px;
-    margin-bottom: 20px;
-}
-
-/* ии попросил сделать стрелку*/
-.faq-question-2::after {
-    content: "";
-    position: absolute; /* Жестко фиксируем стрелку */
-    right: 25px;        /* Отступ строго от правого края кнопки */
-    top: 50%;           /* Ставим ровно по центру по вертикали */
-    
-    width: 10px;
-    height: 10px;
-    border-right: 3px solid rgb(252, 250, 239);
-    border-bottom: 3px solid rgb(252, 250, 239);
-    
-    /* Центрируем и поворачиваем в стрелку вниз */
-    transform: translateY(-70%) rotate(45deg); 
-    transition: transform 0.4s ease;
-}
-
-.faq-question-2.active::after {
-    /* При открытии переворачиваем вверх и чуть корректируем центр */
-    transform: translateY(-30%) rotate(-135deg);
-}
-
-
-
-.faq-3 {
-    margin: 0 auto;
-    width: 80%;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    
-}
-
-.faq-question-3 {
-    position: relative; /* Обязательно! Чтобы стрелка позиционировалась внутри кнопки */
-    margin: 0 auto;
-    width: 70%;
-    border: 2px dashed white;
-    background-color: rgb(255, 113, 172);
-    min-height: 7vh; /* Лучше min-height, чтобы длинный текст не вылезал за края */
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 1.2rem;
-    color: rgb(252, 250, 239);
-    cursor: pointer;
-
-    /* Отступ справа с запасом, чтобы текст никогда не наезжал на стрелку */
-    padding: 10px 50px 10px 25px; 
-    text-align: left; /* Выравнивание текста по левому краю (можно поставить center) */
-    transition: background-color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.faq-question-3:hover {
-   box-shadow: 0px 0px 60px rgba(0,0,0,0.5);
-    background-color: rgb(255, 73, 149);
-}
-
-
-
-.faq-answer-3 {
-    
-    margin: 0 auto;
-    width: 50%;
-    display: flex;
-    justify-content: center;
-    font-size: 1.1rem;
-    letter-spacing: 2px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    background-color: rgb(254, 249, 249);
-    border-radius: 40px;
-    text-decoration: underline;
-
-    
-    max-height: 0;
-    opacity: 0;
-    padding: 0 20px; 
-    margin-top: 0;
-    margin-bottom: 0;
-    overflow: hidden; 
-
-    
-    transition: max-height 0.6s ease, opacity 0.6s ease, padding 1s ease, margin 0.4s ease;
-}
-
-
-.faq-answer-3.open{
-    max-height: 500px; 
-    opacity: 1;
-    padding: 20px;
-    margin-top: 20px;
-    margin-bottom: 20px;
-}
-
-/* ии попросил сделать стрелку*/
-.faq-question-3::after {
-    content: "";
-    position: absolute; /* Жестко фиксируем стрелку */
-    right: 25px;        /* Отступ строго от правого края кнопки */
-    top: 50%;           /* Ставим ровно по центру по вертикали */
-    
-    width: 10px;
-    height: 10px;
-    border-right: 3px solid rgb(252, 250, 239);
-    border-bottom: 3px solid rgb(252, 250, 239);
-    
-    /* Центрируем и поворачиваем в стрелку вниз */
-    transform: translateY(-70%) rotate(45deg); 
-    transition: transform 0.4s ease;
-}
-
-.faq-question-3.active::after {
-    /* При открытии переворачиваем вверх и чуть корректируем центр */
-    transform: translateY(-30%) rotate(-135deg);
-}
-
-
-
-
-
-
-
 
 .to-do-list {
     width: 50%;
     margin: 0 auto;
     padding-bottom: 200px;
 }
-
 
 .to-do-list-block {
     width: 100%;
@@ -770,7 +519,7 @@ h2 {
 
 #task-input {
     height: 7vh;
-    font-family:'Courier New', Courier, monospace;
+    font-family: 'Courier New', Courier, monospace;
     font-size: 1rem;
     font-weight: 600;
     letter-spacing: 1px;
@@ -792,7 +541,7 @@ h2 {
     width: 30%;
     border: 1px solid rgb(245, 245, 245);
     border-radius: 20px;
-    font-family:Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     font-size: 0.9rem;
     background-color: white;
     box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.6);
@@ -800,40 +549,35 @@ h2 {
     cursor: pointer;
 }
 
-
 #add-task-btn:hover {
     box-shadow: 0px 0px 50px rgba(255, 255, 255, 0.8);
     height: 45px;
     width: 155px;
     background-color: rgb(255, 116, 174);
-    color:white;
+    color: white;
     font-weight: bold;
     font-size: 0.93rem;
 }
 
-
 .to-do-task-list-block {
     margin: 20px auto 0;
-    padding: 25px; 
+    padding: 25px;
     box-sizing: border-box;
     width: 90%;
     min-height: 500px;
     background-color: rgb(255, 132, 183);
     border: 2px dashed white;
     border-radius: 40px;
-    text-decoration: underline white;
 }
 
 #task-list {
-    width: 100%; 
-    padding-left: 20px; 
+    width: 100%;
+    padding-left: 20px;
     margin: 0;
     box-sizing: border-box;
-    
     display: flex;
-    flex-direction: column; 
-    gap: 15px; 
-    
+    flex-direction: column;
+    gap: 15px;
     font-size: 1.4rem;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     color: rgb(27, 27, 27);
@@ -843,17 +587,26 @@ h2 {
 #task-list li {
     display: flex;
     justify-content: space-between;
-    align-items: center; 
+    align-items: center;
     width: 100%;
     position: relative;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    min-width: 0; /* ← ОЧЕНЬ ВАЖНО */
+}
+
+/* ← ВОТ ЭТО РЕШЕНИЕ: обертка текста */
+.task-text {
+    flex: 1;
+    min-width: 0; /* ← позволяет тексту сжиматься */
+    word-break: break-word;
+    overflow-wrap: break-word;
 }
 
 #task-list li::before {
     content: "•";
     position: absolute;
     left: -20px;
-    color:white;
+    color: white;
 }
 
 .delete-btn {
@@ -864,10 +617,11 @@ h2 {
     background-color: white;
     box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.6);
     letter-spacing: 1px;
-    margin-left: 15px; 
+    margin-left: 15px;
     height: 30px;
     padding: 0 15px;
-    flex-shrink: 0; 
+    flex-shrink: 0;
+    white-space: nowrap; /* ← кнопка не сжимается */
     cursor: pointer;
 }
 
@@ -876,8 +630,6 @@ h2 {
     color: white;
     font-weight: bold;
 }
-
-
 
 .to-do-list-btn-clear-local {
     width: 100%;
@@ -894,11 +646,10 @@ h2 {
 #btn-clear-local {
     width: 50%;
     height: 6vh;
-
     text-align: center;
     border: 1px solid rgb(245, 245, 245);
     border-radius: 20px;
-    font-family:Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     font-size: 0.9rem;
     background-color: white;
     box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.6);
@@ -909,21 +660,20 @@ h2 {
 #btn-clear-local:hover {
     box-shadow: 0px 0px 50px rgba(255, 255, 255, 0.8);
     background-color: rgb(255, 116, 174);
-    color:white;
+    color: white;
     font-weight: bold;
     font-size: 0.93rem;
 }
 
+.mama {
+    background-color: lightblue;
+}
 
-
-
-
-
-
-
+.active {
+    background: gold;
+}
 
 @media (max-width: 768px) {
-    /* Жёстко центрируем всё */
     header {
         display: flex !important;
         flex-direction: column !important;
@@ -944,7 +694,6 @@ h2 {
         font-size: 2rem;
     }
 
-    /* 1. Навменю — уже и с переносом */
     .nav-menu {
         margin: 0 auto !important;
         padding: 0 !important;
@@ -1093,7 +842,6 @@ h2 {
         font-size: 1.1rem;
     }
 
-    /* 2. To-Do: кнопка "Добавить" — не выпирает текст */
     .to-do-list {
         width: 95%;
         margin: 0 auto;
@@ -1112,6 +860,7 @@ h2 {
         min-height: 45px !important;
         height: auto !important;
         font-size: 1rem !important;
+        width: 100%; /* ← на мобилке инпут на всю ширину */
     }
 
     #task-input::placeholder {
@@ -1124,13 +873,13 @@ h2 {
     #add-task-btn {
         height: auto !important;
         min-height: 50px !important;
-        width: 40% !important;
+        width: 100% !important; /* ← на мобилке кнопка на всю ширину */
         padding: 10px 15px !important;
         font-size: 0.9rem !important;
         flex-shrink: 0;
+        margin-top: 10px;
     }
 
-    /* 3. Задачи — в одну строку, кнопка не сжимается */
     .to-do-task-list-block {
         width: 90%;
         min-height: 350px;
@@ -1138,7 +887,8 @@ h2 {
 
     #task-list {
         width: 100%;
-        font-size: 1.4rem;
+        font-size: 1.2rem; /* ← чуть меньше шрифт на мобилке */
+        padding-left: 15px;
     }
 
     #task-list li {
@@ -1150,25 +900,9 @@ h2 {
     .delete-btn {
         flex-shrink: 0 !important;
         height: auto !important;
-        padding: 5px 10px !important;
-        font-size: 0.85rem !important;
+        padding: 8px 12px !important;
+        font-size: 0.8rem !important;
         width: auto !important;
         margin-left: 10px;
     }
 }
-
-#task-list li {
-    min-width: 0;
-    word-break: break-word;
-}
-.delete-btn {
-    white-space: nowrap;
-}
-
-
-.mama {
-    background-color: lightblue;
-}
-
-.active { background: gold; }
-
