@@ -2447,20 +2447,25 @@ function save(){
 }
 
 
-function render(){
-    taskList.innerHTML = ''
+function render() {
+    taskList.innerHTML = '';
 
     todos.forEach(element => {
-        let li = document.createElement('li')
-        li.textContent = element;
+        let li = document.createElement('li');
 
-        let delBtn = document.createElement('button')
-        delBtn.classList.add('delete-btn')
-        delBtn.textContent = 'Удалить задачу'
+        // ← Оборачиваем текст в span
+        let textSpan = document.createElement('span');
+        textSpan.textContent = element;
+        textSpan.classList.add('task-text');
 
-        li.append(delBtn)
+        let delBtn = document.createElement('button');
+        delBtn.classList.add('delete-btn');
+        delBtn.textContent = 'Удалить задачу';
 
-        taskList.append(li)
+        // ← Добавляем и текст, и кнопку
+        li.append(textSpan, delBtn);
+
+        taskList.append(li);
     });
 }
 
