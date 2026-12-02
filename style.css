@@ -674,6 +674,7 @@ h2 {
 }
 
 @media (max-width: 768px) {
+    /* --- ОБЩЕЕ --- */
     header {
         display: flex !important;
         flex-direction: column !important;
@@ -694,6 +695,7 @@ h2 {
         font-size: 2rem;
     }
 
+    /* --- НАВМЕНЮ --- */
     .nav-menu {
         margin: 0 auto !important;
         padding: 0 !important;
@@ -718,6 +720,7 @@ h2 {
         width: 90%;
     }
 
+    /* --- КАРТИНКА --- */
     #img-picture {
         border-radius: 30px;
         height: 35vh;
@@ -729,14 +732,15 @@ h2 {
         padding-top: 10px;
     }
 
+    /* --- ФОРМА --- */
     .div-form {
         width: 90% !important;
-        padding: 60px !important;
+        padding: 30px 15px !important; /* уменьшили padding */
     }
 
     .div-form-name,
     .div-form-email {
-        width: 90% !important;
+        width: 100% !important; /* поля на всю ширину */
         margin: 0 auto;
     }
 
@@ -746,7 +750,7 @@ h2 {
     }
 
     .div-form-button {
-        width: 80% !important;
+        width: 100% !important; /* кнопка на всю ширину */
         margin: 0 auto;
     }
 
@@ -756,50 +760,19 @@ h2 {
         font-size: 1rem;
     }
 
-    input::placeholder {
-        font-size: 0.9rem;
-    }
-
-    textarea::placeholder {
-        font-size: 0.8rem;
-        padding: 5px;
-    }
-
+    /* --- КАРТОЧКИ ТОВАРОВ --- */
     .card-grid {
         width: 100%;
-    }
-
-    .card {
-        width: 90%;
     }
 
     .products-card-grid {
         margin: 0 auto;
         width: 90%;
         grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-        gap: 60px;
+        gap: 30px; /* уменьшили gap */
     }
 
-    .products-card-grid p {
-        font-size: 1.4rem;
-    }
-
-    .products-card-grid img {
-        width: 100%;
-    }
-
-    .products-card-grid button {
-        font-size: 1.05rem;
-    }
-
-    .modal {
-        width: 100%;
-    }
-
-    .modal.active {
-        width: 100%;
-    }
-
+    /* --- МОДАЛКА --- */
     .modal-div {
         width: 80%;
         border-radius: 50px;
@@ -808,7 +781,7 @@ h2 {
 
     .btn-modal {
         width: 60% !important;
-        height: 80px;
+        height: 60px; /* уменьшили высоту */
         font-size: 1.1rem;
     }
 
@@ -818,6 +791,7 @@ h2 {
         font-size: 0.9rem;
     }
 
+    /* --- FAQ --- */
     .faq {
         width: 90%;
         padding: 50px 0px 50px 0px;
@@ -842,6 +816,7 @@ h2 {
         font-size: 1.1rem;
     }
 
+    /* --- ТУ-ДУ ЛИСТ (САМОЕ ВАЖНОЕ) --- */
     .to-do-list {
         width: 95%;
         margin: 0 auto;
@@ -849,60 +824,75 @@ h2 {
 
     .to-do-list-block {
         width: 100%;
+        height: auto; /* убрали фиксированную высоту */
     }
 
     .mobile-to-do-list-block {
         width: 90%;
+        flex-direction: column; /* инпут и кнопка друг под другом */
+        gap: 15px;
+        padding: 20px 0;
     }
 
+    /* ИНПУТ: на всю ширину, нормальная высота */
     #task-input {
         border-radius: 30px;
-        min-height: 45px !important;
+        min-height: 50px !important;
         height: auto !important;
-        font-size: 1rem !important;
-        width: 100%; /* ← на мобилке инпут на всю ширину */
-    }
-
-    #task-input::placeholder {
+        width: 100% !important; 
+        font-size: 16px !important; /* 16px — чтобы iOS не приближал */
         text-align: center;
-        font-size: 0.88rem;
-        font-family: Arial, Helvetica, sans-serif;
-        font-weight: 300;
     }
 
+    /* КНОПКА ДОБАВИТЬ: на всю ширину, нормальная высота */
     #add-task-btn {
         height: auto !important;
         min-height: 50px !important;
-        width: 100% !important; /* ← на мобилке кнопка на всю ширину */
+        width: 100% !important; 
         padding: 10px 15px !important;
-        font-size: 0.9rem !important;
+        font-size: 1rem !important;
         flex-shrink: 0;
-        margin-top: 10px;
     }
 
+    /* СПИСОК ЗАДАЧ */
     .to-do-task-list-block {
         width: 90%;
         min-height: 350px;
+        padding: 15px; /* уменьшили padding */
     }
 
     #task-list {
         width: 100%;
-        font-size: 1.2rem; /* ← чуть меньше шрифт на мобилке */
+        font-size: 1.1rem; /* уменьшили шрифт */
         padding-left: 15px;
     }
 
+    /* ЛИ ЭЛЕМЕНТ: текст и кнопка в одну строку */
     #task-list li {
         width: 100%;
+        display: flex;
         flex-wrap: nowrap !important;
+        align-items: center;
         gap: 10px;
     }
 
+    /* ТЕКСТ ЗАДАЧИ: занимает всё место, но не ломается на буквы */
+    .task-text {
+        flex: 1;
+        min-width: 0; 
+        word-break: normal; /* вернули нормальный перенос */
+        overflow-wrap: break-word; /* переносим только длинные слова */
+        white-space: normal;
+    }
+
+    /* КНОПКА УДАЛИТЬ: фиксированная, не сжимается */
     .delete-btn {
         flex-shrink: 0 !important;
         height: auto !important;
         padding: 8px 12px !important;
         font-size: 0.8rem !important;
-        width: auto !important;
+        width: auto !important; /* кнопка по размеру текста */
         margin-left: 10px;
+        white-space: nowrap;
     }
 }
