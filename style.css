@@ -1157,6 +1157,14 @@ h2 {
     }
 }
 
+#task-list li {
+    min-width: 0;
+    word-break: break-word;
+}
+.delete-btn {
+    white-space: nowrap;
+}
+
 
 .mama {
     background-color: lightblue;
