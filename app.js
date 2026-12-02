@@ -2453,18 +2453,25 @@ function render() {
     todos.forEach(element => {
         let li = document.createElement('li');
 
-        // ← Оборачиваем текст в span
         let textSpan = document.createElement('span');
         textSpan.textContent = element;
         textSpan.classList.add('task-text');
 
         let delBtn = document.createElement('button');
         delBtn.classList.add('delete-btn');
-        delBtn.textContent = 'Удалить задачу';
 
-        // ← Добавляем и текст, и кнопку
+        // ← Два span: полный текст и крестик
+        let fullText = document.createElement('span');
+        fullText.classList.add('btn-full-text');
+        fullText.textContent = 'Удалить задачу';
+
+        let crossText = document.createElement('span');
+        crossText.classList.add('btn-cross');
+        crossText.textContent = '✕';
+
+        delBtn.append(fullText, crossText);
+
         li.append(textSpan, delBtn);
-
         taskList.append(li);
     });
 }
